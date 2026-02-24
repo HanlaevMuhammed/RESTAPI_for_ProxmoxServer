@@ -1,0 +1,16 @@
+env: "local"
+proxmox_url: "localhost:8006"
+proxmox_user: "ip315s23"
+proxmox_password: "Temasi2010"
+jwt_secret: "jwt-secret-key-2026-university"
+http_server:
+  address: "localhost:8080"
+  timeout: 4s
+  idle_timeout: 60s
+database:
+  host: "localhost"
+  port: "5432"
+  user: "hanlaevm5"
+  password: "Temasi2010."
+  name: "APIforProxmox"
+  sslmode: "disable"
